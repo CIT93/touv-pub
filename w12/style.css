@@ -221,6 +221,15 @@ button[type="submit"]:active {
     text-align: center; /* Centers the text within notes. */
 }
 
+.error-message {
+        color: #dc3545; /* Red color for error messages */
+        font-size: 0.9em;
+        margin-top: 5px;
+        display: block; /* Ensure it takes up its own line */
+        text-align: left; /* Align error message to the left */
+        font-weight: bold;
+    }
+
 .table-container {
     margin-top: 40px;
     overflow-x: auto;

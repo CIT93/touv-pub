@@ -20,6 +20,7 @@
                     <div class="form-group">
                         <label for="householdMembers">Number of People in Household:</label>
                         <input type="number" id="householdMembers" min="1" value="1" placeholder="e.g., 2">
+                        <span id="householdMembersError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                     </div>
                 </fieldset>
 
@@ -28,6 +29,7 @@
                     <div class="form-group">
                         <label for="homeSquareFootage">Home Size (Square Footage):</label>
                         <input type="number" id="homeSquareFootage" min="0" value="0" placeholder="e.g., 1500">
+                        <span id="homeSquareFootageError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                         <p class="note"><em>(Points based on WikiHow categories: Large &gt;2000sqft, Medium 1000-2000sqft, Small &lt;1000sqft, Apartment)</em></p>
                     </div>
                     <div class="form-group checkbox-group">
@@ -58,6 +60,7 @@
                             Vegan or only eat wild meat
                         </label>
                     </div>
+                    <span id="dietTypeError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                 </div>
                 
                 <div class="form-group">
@@ -76,6 +79,7 @@
                             Only fresh, locally grown, or hunted food
                         </label>
                     </div>
+                    <span id="foodPackagingError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                 </div>
             </fieldset>
 
@@ -87,6 +91,7 @@
                     <div class="form-group">
                         <label for="dishwasherWashingMachineRuns">Dishwasher/Washing Machine runs per week (total):</label>
                         <input type="number" id="dishwasherWashingMachineRuns" min="0" value="0" placeholder="e.g., 5">
+                        <span id="dishwasherWashingMachineRunsError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                     </div>
                     <div class="form-group checkbox-group">
                         <label for="hasDishwasher">
@@ -108,6 +113,7 @@
                     <div class="form-group">
                         <label for="annualNewItemsPurchased">Number of new household items purchased annually:</label>
                         <input type="number" id="annualNewItemsPurchased" min="0" value="0" placeholder="e.g., 4">
+                        <span id="annualNewItemsPurchasedError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                     </div>
                     <div class="form-group checkbox-group">
                         <label for="onlySecondhand">
@@ -123,6 +129,7 @@
                     <div class="form-group">
                         <label for="weeklyGarbageCans">Number of garbage cans filled per week:</label>
                         <input type="number" id="weeklyGarbageCans" min="0" step="0.5" value="0" placeholder="e.g., 1.5">
+                        <span id="weeklyGarbageCansError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                         <p class="note"><em>(Use 0.5 for half a garbage can or less)</em></p>
                     </div>
                 </fieldset>
@@ -173,6 +180,7 @@
                             Food waste (composting)
                         </label>
                     </div>
+                    <span id="recyclingError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                 </fieldset>
 
                 <!-- Place this after Recycling fieldset  -->
@@ -181,10 +189,12 @@
                     <div class="form-group">
                         <label for="annualVehicleMiles">Annual Personal Vehicle Miles Driven:</label>
                         <input type="number" id="annualVehicleMiles" min="0" value="0" placeholder="e.g., 10000">
+                        <span id="annualVehicleMilesError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                     </div>
                     <div class="form-group">
                         <label for="annualPublicTransitMiles">Annual Public Transit Miles:</label>
                         <input type="number" id="annualPublicTransitMiles" min="0" value="0" placeholder="e.g., 500">
+                        <span id="annualPublicTransitMilesError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                     </div>
                     <div class="form-group radio-group">
                         <p class="radio-group-heading">Annual Flight Travel:</p>
@@ -200,6 +210,7 @@
                             <input type="radio" id="flightContinent" name="flightTravel" value="continent">
                             Far (to another continent)
                         </label>
+                        <span id="flightTravelError" class="error-message" style="display: none;">remove after testing error message goes here</span>
                     </div>
                 </fieldset>
                 
